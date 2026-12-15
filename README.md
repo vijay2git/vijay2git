@@ -155,11 +155,13 @@ Containers · Infrastructure
 <br/>
 <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" />
 <br/>
-<img src="https://img.shields.io/badge/RAG_SYSTEMS-172A50?style=flat-square" alt="RAG systems" />
-<img src="https://img.shields.io/badge/LLMs-172A50?style=flat-square" alt="LLMs" />
-<img src="https://img.shields.io/badge/Ollama-172A50?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-<img src="https://img.shields.io/badge/ChromaDB-172A50?style=flat-square" alt="ChromaDB" />
-<img src="https://img.shields.io/badge/Embeddings-172A50?style=flat-square" alt="Embeddings" />
+<p>
+  <b>RAG Systems</b> &nbsp;·&nbsp;
+  <b>LLMs</b> &nbsp;·&nbsp;
+  <b>Ollama</b> &nbsp;·&nbsp;
+  <b>ChromaDB</b> &nbsp;·&nbsp;
+  <b>Embeddings</b>
+</p>
 </details>
 
 <details open>
@@ -167,9 +169,11 @@ Containers · Infrastructure
 <br/>
 <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,vite,tailwind,bootstrap" />
 <br/>
-<img src="https://img.shields.io/badge/Framer_Motion-111111?style=flat-square&logo=framer" alt="Framer Motion" />
-<img src="https://img.shields.io/badge/GSAP-111111?style=flat-square&logo=greensock" alt="GSAP" />
-<img src="https://img.shields.io/badge/Shadcn_UI-111111?style=flat-square" alt="Shadcn UI" />
+<p>
+  <b>Framer Motion</b> &nbsp;·&nbsp;
+  <b>GSAP</b> &nbsp;·&nbsp;
+  <b>shadcn/ui</b>
+</p>
 </details>
 
 <details open>
