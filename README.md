@@ -6,9 +6,9 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=vijay2git&label=PROFILE+VISITORS&color=9B7B35&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/vijay2git?label=FOLLOWERS&style=for-the-badge&color=9B7B35&logo=github" />
-<img src="https://img.shields.io/github/stars/vijay2git?label=STARS&style=for-the-badge&color=9B7B35&logo=github" />
+<img src="https://komarev.com/ghpvc/?username=vijay2git&label=PROFILE+VISITORS&color=9B7B35&style=flat-square" />
+<img src="https://img.shields.io/github/followers/vijay2git?label=FOLLOWERS&style=flat-square&color=9B7B35&logo=github" />
+<img src="https://img.shields.io/github/stars/vijay2git?label=STARS&style=flat-square&color=9B7B35&logo=github" />
 
 <br/><br/>
 
@@ -58,9 +58,9 @@ I'm an AI Engineer focused on building scalable AI and machine learning applicat
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/REAL_MADRID-MADRIDISTA-C8A45D?style=for-the-badge&logo=realmadrid&logoColor=white" />
-<img src="https://img.shields.io/badge/CRISTIANO_RONALDO-LEGEND-172A50?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/NUMBER-7-C8A45D?style=for-the-badge" />
+<img src="https://img.shields.io/badge/REAL_MADRID-MADRIDISTA-C8A45D?style=flat-square&logo=realmadrid&logoColor=white" />
+<img src="https://img.shields.io/badge/CRISTIANO_RONALDO-LEGEND-172A50?style=flat-square&logoColor=white" />
+<img src="https://img.shields.io/badge/NUMBER-7-C8A45D?style=flat-square" />
 
 **¡HALA MADRID! ¡HASTA EL FINAL, VAMOS REAL! SIUUUU.**
 
@@ -155,11 +155,11 @@ Containers · Infrastructure
 <br/>
 <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" />
 <br/>
-<img src="https://img.shields.io/badge/RAG-111111?style=for-the-badge" alt="RAG" />
-<img src="https://img.shields.io/badge/LLMs-111111?style=for-the-badge" alt="LLMs" />
-<img src="https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama" alt="Ollama" />
-<img src="https://img.shields.io/badge/ChromaDB-111111?style=for-the-badge" alt="ChromaDB" />
-<img src="https://img.shields.io/badge/Embeddings-111111?style=for-the-badge" alt="Embeddings" />
+<img src="https://img.shields.io/badge/RAG_SYSTEMS-172A50?style=flat-square" alt="RAG systems" />
+<img src="https://img.shields.io/badge/LLMs-172A50?style=flat-square" alt="LLMs" />
+<img src="https://img.shields.io/badge/Ollama-172A50?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+<img src="https://img.shields.io/badge/ChromaDB-172A50?style=flat-square" alt="ChromaDB" />
+<img src="https://img.shields.io/badge/Embeddings-172A50?style=flat-square" alt="Embeddings" />
 </details>
 
 <details open>
@@ -167,9 +167,9 @@ Containers · Infrastructure
 <br/>
 <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,vite,tailwind,bootstrap" />
 <br/>
-<img src="https://img.shields.io/badge/Framer_Motion-111111?style=for-the-badge&logo=framer" alt="Framer Motion" />
-<img src="https://img.shields.io/badge/GSAP-111111?style=for-the-badge&logo=greensock" alt="GSAP" />
-<img src="https://img.shields.io/badge/Shadcn_UI-111111?style=for-the-badge" alt="Shadcn UI" />
+<img src="https://img.shields.io/badge/Framer_Motion-111111?style=flat-square&logo=framer" alt="Framer Motion" />
+<img src="https://img.shields.io/badge/GSAP-111111?style=flat-square&logo=greensock" alt="GSAP" />
+<img src="https://img.shields.io/badge/Shadcn_UI-111111?style=flat-square" alt="Shadcn UI" />
 </details>
 
 <details open>
@@ -394,7 +394,9 @@ Containers · Infrastructure
 
 ## `09 / GITHUB TROPHIES · THE HONOURS`
 
-<img src="https://github-profile-trophy.vercel.app/?username=vijay2git&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7" width="100%" alt="GitHub profile trophies" />
+<a href="https://github.com/vijay2git?tab=achievements">
+  <img src="https://gitshine.com/trophy?username=vijay2git&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7" width="100%" alt="GitHub profile trophies" />
+</a>
 
 </div>
 
@@ -423,10 +425,10 @@ Containers · Infrastructure
 ## `11 / LET'S CONNECT · THE LOCKER ROOM`
 
 <a href="https://github.com/vijay2git">
-  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" />
 </a>
 <a href="https://linkedin.com/in/vijayaraghavan-s">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
 </a>
 
 <br/><br/>
