@@ -6,6 +6,12 @@
 
 <br/>
 
+<img src="https://lottie.host/cdb5e749-f393-4333-ad23-8200f121e8d3/Z4sIS9xKDC.svg?v=1" width="280" alt="Floating animated character" />
+
+
+
+<br/>
+
 <img src="https://komarev.com/ghpvc/?username=vijay2git&label=PROFILE+VISITORS&color=9B7B35&style=flat-square" />
 <img src="https://img.shields.io/github/followers/vijay2git?label=FOLLOWERS&style=flat-square&color=9B7B35&logo=github" />
 <img src="https://img.shields.io/github/stars/vijay2git?label=STARS&style=flat-square&color=9B7B35&logo=github" />
