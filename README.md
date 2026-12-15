@@ -155,13 +155,7 @@ Containers · Infrastructure
 <br/>
 <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" />
 <br/>
-<p>
-  <b>RAG Systems</b> &nbsp;·&nbsp;
-  <b>LLMs</b> &nbsp;·&nbsp;
-  <b>Ollama</b> &nbsp;·&nbsp;
-  <b>ChromaDB</b> &nbsp;·&nbsp;
-  <b>Embeddings</b>
-</p>
+
 </details>
 
 <details open>
@@ -169,11 +163,7 @@ Containers · Infrastructure
 <br/>
 <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,vite,tailwind,bootstrap" />
 <br/>
-<p>
-  <b>Framer Motion</b> &nbsp;·&nbsp;
-  <b>GSAP</b> &nbsp;·&nbsp;
-  <b>shadcn/ui</b>
-</p>
+
 </details>
 
 <details open>
