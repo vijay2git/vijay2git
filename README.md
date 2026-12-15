@@ -363,7 +363,7 @@ Containers · Infrastructure
 
 ## `09 / GITHUB TROPHIES`
 
-<img src="https://github-profile-trophy.vercel.app/?username=vijay2git&theme=matrix&no-frame=true&no-bg=true&margin-w=8&column=7" width="100%" alt="GitHub profile trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=vijay2git&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7" width="100%" alt="GitHub profile trophies" />
 
 </div>
 
