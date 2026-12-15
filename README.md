@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B14,45:263653,100:C8A45D&height=230&section=header&text=VIJAYARAGHAVAN%20S&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BUILD.%20BREAK.%20REBUILD.&descAlignY=62&descSize=18" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=1800&pause=450&color=D4AF37&center=true&vCenter=true&width=850&lines=AI+%26+MACHINE+LEARNING+ENTHUSIAST;FULL+STACK+DEVELOPER;BACKEND+ENGINEER;RAG+%7C+LLMs+%7C+INTELLIGENT+SYSTEMS;BUILDING+IDEAS+INTO+REAL+PRODUCTS;MADRIDISTA+%7C+HALA+MADRID;ADN+DE+CAMPEON+%7C+SIUUU" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=1800&pause=450&color=D4AF37&center=true&vCenter=true&width=850&lines=AI+ENGINEER;SCALABLE+AI+%26+MACHINE+LEARNING+SYSTEMS;FULL+STACK+DEVELOPER;BACKEND+ENGINEER;RAG+%7C+LLMs+%7C+INTELLIGENT+SYSTEMS;BUILDING+IDEAS+INTO+REAL+PRODUCTS;MADRIDISTA+%7C+HALA+MADRID;ADN+DE+CAMPEON+%7C+SIUUU" />
 
 <br/>
 
@@ -29,31 +29,31 @@ class Vijay:
     def __init__(self):
         self.name = "Vijayaraghavan S"
         self.education = "B.Tech Artificial Intelligence & ML"
-        self.role = "AI/ML Student | Full Stack Developer"
+        self.role = "AI Engineer | Full Stack Developer"
         self.club = "Real Madrid CF"
         self.favourite_player = "Cristiano Ronaldo"
         self.number = 7
         self.focus = [
-            "Artificial Intelligence",
-            "Machine Learning",
+            "Scalable AI Applications",
+            "Machine Learning Systems",
+            "LLMs & RAG Architectures",
+            "Model Development & Deployment",
+            "Backend & Distributed Systems",
             "Full Stack Development",
-            "Backend Engineering",
-            "RAG & LLM Applications",
-            "Creative Technology",
         ]
-        self.motto = "Build. Break. Rebuild."
+        self.motto = "Build. Scale. Innovate."
 
     def ship(self, idea):
         return self.research(idea).design().build().test().deploy()
 ```
 
-I'm an AI & ML student, full-stack developer and freelancer focused on building intelligent applications, backend systems and polished digital experiences.
+I'm an AI Engineer focused on building scalable AI and machine learning applications, intelligent systems and production-ready products. I work across model integration, LLM and RAG architectures, backend engineering and full-stack development.
 
-- 🧠 Exploring AI, LLMs, RAG and intelligent automation.
-- ⚙️ Building APIs, backend systems and data-driven applications.
-- 🌐 Developing modern web applications.
-- 🎨 Exploring UI/UX, motion design and creative technology.
-- 🚀 Turning ideas into working products.
+- 🧠 Engineering scalable AI and machine learning applications.
+- 🤖 Building with LLMs, RAG architectures and intelligent automation.
+- ⚙️ Developing production-ready APIs, backend services and ML pipelines.
+- 🌐 Shipping full-stack products that bring AI capabilities to users.
+- 🚀 Turning ideas into reliable, deployable systems.
 - ⚽ Madridista. Cristiano Ronaldo fan. Hala Madrid.
 
 <div align="center">
