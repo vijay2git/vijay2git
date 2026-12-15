@@ -12,8 +12,6 @@
 
 <br/><br/>
 
-<img src="https://lottie.host/cdb5e749-f393-4333-ad23-8200f121e8d3/Z4sIS9xKDC.svg?v=1" width="340" alt="Developer motion animation" />
-
 </div>
 
 ---
@@ -126,11 +124,11 @@ Containers · Infrastructure
 <br/>
 <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow" />
 <br/>
-![RAG](https://img.shields.io/badge/RAG-111111?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-111111?style=for-the-badge)
-![Ollama](https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-111111?style=for-the-badge)
-![Embeddings](https://img.shields.io/badge/Embeddings-111111?style=for-the-badge)
+<img src="https://img.shields.io/badge/RAG-111111?style=for-the-badge" alt="RAG" />
+<img src="https://img.shields.io/badge/LLMs-111111?style=for-the-badge" alt="LLMs" />
+<img src="https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama" alt="Ollama" />
+<img src="https://img.shields.io/badge/ChromaDB-111111?style=for-the-badge" alt="ChromaDB" />
+<img src="https://img.shields.io/badge/Embeddings-111111?style=for-the-badge" alt="Embeddings" />
 </details>
 
 <details open>
@@ -138,9 +136,9 @@ Containers · Infrastructure
 <br/>
 <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,vite,tailwind,bootstrap" />
 <br/>
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-111111?style=for-the-badge&logo=framer)
-![GSAP](https://img.shields.io/badge/GSAP-111111?style=for-the-badge&logo=greensock)
-![Shadcn UI](https://img.shields.io/badge/Shadcn_UI-111111?style=for-the-badge)
+<img src="https://img.shields.io/badge/Framer_Motion-111111?style=for-the-badge&logo=framer" alt="Framer Motion" />
+<img src="https://img.shields.io/badge/GSAP-111111?style=for-the-badge&logo=greensock" alt="GSAP" />
+<img src="https://img.shields.io/badge/Shadcn_UI-111111?style=for-the-badge" alt="Shadcn UI" />
 </details>
 
 <details open>
@@ -319,15 +317,27 @@ Containers · Infrastructure
 
 ### 👾 PAC-MAN
 
-<img src="https://raw.githubusercontent.com/vijay2git/vijay2git/output/pacman-contribution-graph.svg" width="100%" alt="Animated Pac-Man contribution graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vijay2git/vijay2git/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vijay2git/vijay2git/output/pacman-contribution-graph.svg" />
+  <img src="https://raw.githubusercontent.com/vijay2git/vijay2git/output/pacman-contribution-graph.svg" width="100%" alt="Animated Pac-Man contribution graph" />
+</picture>
 
 ### 🧱 BREAKOUT
 
-<img src="https://raw.githubusercontent.com/vijay2git/vijay2git/output/breakout-contribution-graph.svg" width="100%" alt="Animated Breakout contribution graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vijay2git/vijay2git/output/breakout-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vijay2git/vijay2git/output/breakout-contribution-graph.svg" />
+  <img src="https://raw.githubusercontent.com/vijay2git/vijay2git/output/breakout-contribution-graph.svg" width="100%" alt="Animated Breakout contribution graph" />
+</picture>
 
 ### 🚀 GALAGA
 
-<img src="https://raw.githubusercontent.com/vijay2git/vijay2git/output/galaga-contribution-graph.svg" width="100%" alt="Animated Galaga contribution graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vijay2git/vijay2git/output/galaga-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vijay2git/vijay2git/output/galaga-contribution-graph.svg" />
+  <img src="https://raw.githubusercontent.com/vijay2git/vijay2git/output/galaga-contribution-graph.svg" width="100%" alt="Animated Galaga contribution graph" />
+</picture>
 
 *INSERT COIN. WRITE CODE. REPEAT.*
 
