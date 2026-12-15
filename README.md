@@ -1,6 +1,6 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B14,45:263653,100:C8A45D&height=230&section=header&text=VIJAYARAGHAVAN%20S&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BUILD.%20BREAK.%20REBUILD.&descAlignY=62&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B14,45:263653,100:C8A45D&height=230&section=header&text=VIJAYARAGHAVAN%20S&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BUILD.%20SCALE.%20INNOVATE.&descAlignY=62&descSize=18" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=1800&pause=450&color=D4AF37&center=true&vCenter=true&width=850&lines=AI+ENGINEER;SCALABLE+AI+%26+MACHINE+LEARNING+SYSTEMS;FULL+STACK+DEVELOPER;BACKEND+ENGINEER;RAG+%7C+LLMs+%7C+INTELLIGENT+SYSTEMS;BUILDING+IDEAS+INTO+REAL+PRODUCTS;MADRIDISTA+%7C+HALA+MADRID;ADN+DE+CAMPEON+%7C+SIUUU" />
 
@@ -20,7 +20,7 @@
 
 ## `01 / DEVELOPER PROFILE · PERFIL MADRIDISTA`
 
-**BUILD. BREAK. REBUILD.**
+**BUILD. SCALE. INNOVATE.**
 
 </div>
 
