@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B14,45:263653,100:C8A45D&height=230&section=header&text=VIJAYARAGHAVAN%20S&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BUILD.%20BREAK.%20REBUILD.&descAlignY=62&descSize=18" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=1800&pause=450&color=D4AF37&center=true&vCenter=true&width=850&lines=AI+%26+MACHINE+LEARNING+ENTHUSIAST;FULL+STACK+DEVELOPER;BACKEND+ENGINEER;RAG+%7C+LLMs+%7C+INTELLIGENT+SYSTEMS;BUILDING+IDEAS+INTO+REAL+PRODUCTS" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=1800&pause=450&color=D4AF37&center=true&vCenter=true&width=850&lines=AI+%26+MACHINE+LEARNING+ENTHUSIAST;FULL+STACK+DEVELOPER;BACKEND+ENGINEER;RAG+%7C+LLMs+%7C+INTELLIGENT+SYSTEMS;BUILDING+IDEAS+INTO+REAL+PRODUCTS;MADRIDISTA+%7C+HALA+MADRID;ADN+DE+CAMPEON+%7C+SIUUU" />
 
 <br/>
 
@@ -18,7 +18,7 @@
 
 <div align="center">
 
-## `01 / THE DEVELOPER`
+## `01 / PERFIL MADRIDISTA`
 
 **BUILD. BREAK. REBUILD.**
 
@@ -62,7 +62,29 @@ I'm an AI & ML student, full-stack developer and freelancer focused on building 
 <img src="https://img.shields.io/badge/CRISTIANO_RONALDO-LEGEND-172A50?style=for-the-badge&logoColor=white" />
 <img src="https://img.shields.io/badge/NUMBER-7-C8A45D?style=for-the-badge" />
 
-**HALA MADRID. SIUUUU.**
+**¡HALA MADRID! ¡HASTA EL FINAL, VAMOS REAL! SIUUUU.**
+
+</div>
+
+<div align="center">
+
+### 🇪🇸 DICCIONARIO MADRIDISTA
+
+| Término | Significado |
+|:---|:---|
+| **Madridismo** | La pasión, identidad y orgullo de ser del Real Madrid. |
+| **Hala Madrid** | El grito de apoyo al club: ¡vamos, Madrid! |
+| **¡Hasta el final, vamos Real!** | Apoyar al equipo hasta el último minuto. |
+| **Los Blancos** | Apodo del Real Madrid por su tradicional camiseta blanca. |
+| **La Casa Blanca** | Apodo asociado al Real Madrid. |
+| **El Bernabéu** | El estadio y hogar del madridismo. |
+| **ADN Madridista** | Ambición, carácter competitivo y mentalidad de remontada. |
+| **La Décima** | La décima Copa de Europa, conquistada en 2014. |
+| **La Duodécima** | La duodécima Copa de Europa, conquistada en 2017. |
+| **La Decimotercera** | La decimotercera Copa de Europa, conquistada en 2018. |
+| **Remontada** | Darle la vuelta a un marcador adverso. |
+| **El Bicho / CR7** | Apodos asociados a Cristiano Ronaldo. |
+| **SIUUU** | La icónica celebración de Cristiano. |
 
 </div>
 
@@ -70,7 +92,7 @@ I'm an AI & ML student, full-stack developer and freelancer focused on building 
 
 <div align="center">
 
-## `02 / CURRENT OPERATIONS`
+## `02 / EL ONCE INICIAL`
 
 *Engineering intelligent systems. Building useful products.*
 
@@ -127,7 +149,7 @@ Containers · Infrastructure
 
 <div align="center">
 
-## `03 / TECHNOLOGY ARSENAL`
+## `03 / LA PIZARRA TÁCTICA`
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2200&pause=700&color=D4AF37&center=true&vCenter=true&width=650&lines=TOOLS+ARE+EXTENSIONS+OF+THOUGHT;LEARN+THE+TOOLS.+ENGINEER+THE+SYSTEMS." />
 
@@ -183,7 +205,7 @@ Containers · Infrastructure
 
 <div align="center">
 
-## `04 / FEATURED PROJECTS`
+## `04 / EL TERRENO DE JUEGO`
 
 *From concepts to functional systems.*
 
@@ -264,7 +286,7 @@ Containers · Infrastructure
 
 <div align="center">
 
-## `05 / ENGINEERING PROTOCOL`
+## `05 / ADN DE CAMPEÓN`
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=1500&pause=450&color=D4AF37&center=true&vCenter=true&width=700&lines=IDEA+%E2%86%92+RESEARCH;RESEARCH+%E2%86%92+ARCHITECTURE;ARCHITECTURE+%E2%86%92+BUILD;BUILD+%E2%86%92+DEBUG;DEBUG+%E2%86%92+OPTIMIZE;OPTIMIZE+%E2%86%92+SHIP" />
 
@@ -306,7 +328,7 @@ Containers · Infrastructure
 
 <div align="center">
 
-## `06 / GITHUB STATISTICS`
+## `06 / EL MARCADOR`
 
 <img src="https://github-readme-stats.vercel.app/api?username=vijay2git&show_icons=true&theme=transparent&hide_border=true&title_color=D4AF37&icon_color=D4AF37&text_color=FFFFFF&rank_icon=github" width="49%" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=vijay2git&theme=dark&hide_border=true&background=00000000&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37" width="49%" />
@@ -325,7 +347,7 @@ Containers · Infrastructure
 
 <div align="center">
 
-## `07 / THE BERNABÉU ARCADE`
+## `07 / NOCHES EUROPEAS EN EL BERNABÉU`
 
 **YOUR CONTRIBUTIONS. REIMAGINED AS ARCADE GAMES.**
 
@@ -361,7 +383,7 @@ Containers · Infrastructure
 
 <div align="center">
 
-## `08 / CONTRIBUTION SNAKE`
+## `08 / EL CAMINO A LA GLORIA`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vijay2git/vijay2git/output/github-contribution-grid-snake-dark.svg" />
@@ -375,7 +397,7 @@ Containers · Infrastructure
 
 <div align="center">
 
-## `09 / GITHUB TROPHIES`
+## `09 / EL PALMARÉS`
 
 <img src="https://github-profile-trophy.vercel.app/?username=vijay2git&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7" width="100%" alt="GitHub profile trophies" />
 
@@ -385,9 +407,9 @@ Containers · Infrastructure
 
 <div align="center">
 
-## `10 / CURRENT MISSION`
+## `10 / PRÓXIMO OBJETIVO`
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=21&duration=2000&pause=600&color=D4AF37&center=true&vCenter=true&width=850&lines=MASTER+ARTIFICIAL+INTELLIGENCE;ENGINEER+PRODUCTION+SYSTEMS;BUILD+INTELLIGENT+PRODUCTS;LEVEL+UP+EVERY+DAY;NEVER+STOP+SHIPPING" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=21&duration=2000&pause=600&color=D4AF37&center=true&vCenter=true&width=850&lines=MASTER+ARTIFICIAL+INTELLIGENCE;ENGINEER+PRODUCTION+SYSTEMS;BUILD+INTELLIGENT+PRODUCTS;LEVEL+UP+EVERY+DAY;NUNCA+DEJES+DE+CONSTRUIR;HASTA+EL+FINAL" />
 
 | OBJECTIVE | STATUS |
 |:---|:---|
@@ -403,7 +425,7 @@ Containers · Infrastructure
 
 <div align="center">
 
-## `11 / CONNECT`
+## `11 / EL VESTUARIO`
 
 <a href="https://github.com/vijay2git">
   <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
@@ -418,7 +440,7 @@ Containers · Infrastructure
 ### LEARN SOMETHING.
 ### SHIP SOMETHING.
 
-**HALA MADRID. SIUUUU.**
+**¡HALA MADRID! ¡HASTA EL FINAL, VAMOS REAL! SIUUUU.**
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:C8A45D,50:263653,100:080B14&height=150&section=footer&animation=fadeIn" />
 
