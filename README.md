@@ -72,7 +72,7 @@ I'm an AI Engineer focused on building scalable AI and machine learning applicat
 
 **Madridista by heart. Builder by nature. Hasta el final.**
 
-I stand with **Los Blancos**, carry the **ADN Madridista**, and believe in **remontadas** when the odds look impossible.  
+I stand with **Los Blancos**, carry the **Madridista DNA**, and believe in **remontadas** when the odds look impossible.  
 Inspired by **Cristiano Ronaldo**, **El Bicho**, and the mentality to keep showing up, keep improving, and never stop competing.
 
 **My kind of mentality:** *Trabajo. Disciplina. Ambición. Nunca te rindas.*
