@@ -1,14 +1,14 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,45:240000,100:990000&height=230&section=header&text=VIJAYARAGHAVAN%20S&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BUILD.%20BREAK.%20REBUILD.&descAlignY=62&descSize=18" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080B14,45:263653,100:C8A45D&height=230&section=header&text=VIJAYARAGHAVAN%20S&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BUILD.%20BREAK.%20REBUILD.&descAlignY=62&descSize=18" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=1800&pause=450&color=FF3333&center=true&vCenter=true&width=850&lines=AI+%26+MACHINE+LEARNING+ENTHUSIAST;FULL+STACK+DEVELOPER;BACKEND+ENGINEER;RAG+%7C+LLMs+%7C+INTELLIGENT+SYSTEMS;BUILDING+IDEAS+INTO+REAL+PRODUCTS" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=1800&pause=450&color=D4AF37&center=true&vCenter=true&width=850&lines=AI+%26+MACHINE+LEARNING+ENTHUSIAST;FULL+STACK+DEVELOPER;BACKEND+ENGINEER;RAG+%7C+LLMs+%7C+INTELLIGENT+SYSTEMS;BUILDING+IDEAS+INTO+REAL+PRODUCTS" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=vijay2git&label=PROFILE+VISITORS&color=8B0000&style=for-the-badge" />
-<img src="https://img.shields.io/github/followers/vijay2git?label=FOLLOWERS&style=for-the-badge&color=8B0000&logo=github" />
-<img src="https://img.shields.io/github/stars/vijay2git?label=STARS&style=for-the-badge&color=8B0000&logo=github" />
+<img src="https://komarev.com/ghpvc/?username=vijay2git&label=PROFILE+VISITORS&color=9B7B35&style=for-the-badge" />
+<img src="https://img.shields.io/github/followers/vijay2git?label=FOLLOWERS&style=for-the-badge&color=9B7B35&logo=github" />
+<img src="https://img.shields.io/github/stars/vijay2git?label=STARS&style=for-the-badge&color=9B7B35&logo=github" />
 
 <br/><br/>
 
@@ -30,6 +30,9 @@ class Vijay:
         self.name = "Vijayaraghavan S"
         self.education = "B.Tech Artificial Intelligence & ML"
         self.role = "AI/ML Student | Full Stack Developer"
+        self.club = "Real Madrid CF"
+        self.favourite_player = "Cristiano Ronaldo"
+        self.number = 7
         self.focus = [
             "Artificial Intelligence",
             "Machine Learning",
@@ -51,6 +54,17 @@ I'm an AI & ML student, full-stack developer and freelancer focused on building 
 - 🌐 Developing modern web applications.
 - 🎨 Exploring UI/UX, motion design and creative technology.
 - 🚀 Turning ideas into working products.
+- ⚽ Madridista. Cristiano Ronaldo fan. Hala Madrid.
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/REAL_MADRID-MADRIDISTA-C8A45D?style=for-the-badge&logo=realmadrid&logoColor=white" />
+<img src="https://img.shields.io/badge/CRISTIANO_RONALDO-LEGEND-172A50?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/NUMBER-7-C8A45D?style=for-the-badge" />
+
+**HALA MADRID. SIUUUU.**
+
+</div>
 
 ---
 
@@ -115,7 +129,7 @@ Containers · Infrastructure
 
 ## `03 / TECHNOLOGY ARSENAL`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2200&pause=700&color=FF3333&center=true&vCenter=true&width=650&lines=TOOLS+ARE+EXTENSIONS+OF+THOUGHT;LEARN+THE+TOOLS.+ENGINEER+THE+SYSTEMS." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2200&pause=700&color=D4AF37&center=true&vCenter=true&width=650&lines=TOOLS+ARE+EXTENSIONS+OF+THOUGHT;LEARN+THE+TOOLS.+ENGINEER+THE+SYSTEMS." />
 
 </div>
 
@@ -252,7 +266,7 @@ Containers · Infrastructure
 
 ## `05 / ENGINEERING PROTOCOL`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=1500&pause=450&color=FF3333&center=true&vCenter=true&width=700&lines=IDEA+%E2%86%92+RESEARCH;RESEARCH+%E2%86%92+ARCHITECTURE;ARCHITECTURE+%E2%86%92+BUILD;BUILD+%E2%86%92+DEBUG;DEBUG+%E2%86%92+OPTIMIZE;OPTIMIZE+%E2%86%92+SHIP" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=1500&pause=450&color=D4AF37&center=true&vCenter=true&width=700&lines=IDEA+%E2%86%92+RESEARCH;RESEARCH+%E2%86%92+ARCHITECTURE;ARCHITECTURE+%E2%86%92+BUILD;BUILD+%E2%86%92+DEBUG;DEBUG+%E2%86%92+OPTIMIZE;OPTIMIZE+%E2%86%92+SHIP" />
 
 </div>
 
@@ -294,16 +308,16 @@ Containers · Infrastructure
 
 ## `06 / GITHUB STATISTICS`
 
-<img src="https://github-readme-stats.vercel.app/api?username=vijay2git&show_icons=true&theme=transparent&hide_border=true&title_color=FF3333&icon_color=FF3333&text_color=FFFFFF&rank_icon=github" width="49%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=vijay2git&theme=dark&hide_border=true&background=00000000&ring=FF3333&fire=FF3333&currStreakLabel=FF3333" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api?username=vijay2git&show_icons=true&theme=transparent&hide_border=true&title_color=D4AF37&icon_color=D4AF37&text_color=FFFFFF&rank_icon=github" width="49%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=vijay2git&theme=dark&hide_border=true&background=00000000&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37" width="49%" />
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vijay2git&layout=compact&theme=transparent&hide_border=true&title_color=FF3333&text_color=FFFFFF" width="45%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vijay2git&layout=compact&theme=transparent&hide_border=true&title_color=D4AF37&text_color=FFFFFF" width="45%" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vijay2git&bg_color=000000&color=FFFFFF&line=FF3333&point=FF3333&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vijay2git&bg_color=000000&color=FFFFFF&line=D4AF37&point=D4AF37&area=true&hide_border=true" width="100%" />
 
 </div>
 
@@ -311,7 +325,7 @@ Containers · Infrastructure
 
 <div align="center">
 
-## `07 / THE ARCADE`
+## `07 / THE BERNABÉU ARCADE`
 
 **YOUR CONTRIBUTIONS. REIMAGINED AS ARCADE GAMES.**
 
@@ -373,7 +387,7 @@ Containers · Infrastructure
 
 ## `10 / CURRENT MISSION`
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=21&duration=2000&pause=600&color=FF3333&center=true&vCenter=true&width=850&lines=MASTER+ARTIFICIAL+INTELLIGENCE;ENGINEER+PRODUCTION+SYSTEMS;BUILD+INTELLIGENT+PRODUCTS;LEVEL+UP+EVERY+DAY;NEVER+STOP+SHIPPING" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=21&duration=2000&pause=600&color=D4AF37&center=true&vCenter=true&width=850&lines=MASTER+ARTIFICIAL+INTELLIGENCE;ENGINEER+PRODUCTION+SYSTEMS;BUILD+INTELLIGENT+PRODUCTS;LEVEL+UP+EVERY+DAY;NEVER+STOP+SHIPPING" />
 
 | OBJECTIVE | STATUS |
 |:---|:---|
@@ -404,8 +418,10 @@ Containers · Infrastructure
 ### LEARN SOMETHING.
 ### SHIP SOMETHING.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,50:180000,100:050505&height=150&section=footer&animation=fadeIn" />
+**HALA MADRID. SIUUUU.**
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=24&duration=1800&pause=800&color=FF3333&center=true&vCenter=true&width=420&lines=GAME+OVER%3F+NEVER.;SIUUUU+%E2%9A%A1" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:C8A45D,50:263653,100:080B14&height=150&section=footer&animation=fadeIn" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=24&duration=1800&pause=800&color=D4AF37&center=true&vCenter=true&width=420&lines=HALA+MADRID.;SIUUUU+%E2%9A%A1" />
 
 </div>
