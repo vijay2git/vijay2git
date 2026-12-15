@@ -18,7 +18,7 @@
 
 <div align="center">
 
-## `01 / PERFIL MADRIDISTA`
+## `01 / DEVELOPER PROFILE · PERFIL MADRIDISTA`
 
 **BUILD. BREAK. REBUILD.**
 
@@ -68,23 +68,41 @@ I'm an AI & ML student, full-stack developer and freelancer focused on building 
 
 <div align="center">
 
-### 🇪🇸 DICCIONARIO MADRIDISTA
+### 🇪🇸 MADRIDISTA GLOSSARY / DICCIONARIO MADRIDISTA
 
-| Término | Significado |
-|:---|:---|
-| **Madridismo** | La pasión, identidad y orgullo de ser del Real Madrid. |
-| **Hala Madrid** | El grito de apoyo al club: ¡vamos, Madrid! |
-| **¡Hasta el final, vamos Real!** | Apoyar al equipo hasta el último minuto. |
-| **Los Blancos** | Apodo del Real Madrid por su tradicional camiseta blanca. |
-| **La Casa Blanca** | Apodo asociado al Real Madrid. |
-| **El Bernabéu** | El estadio y hogar del madridismo. |
-| **ADN Madridista** | Ambición, carácter competitivo y mentalidad de remontada. |
-| **La Décima** | La décima Copa de Europa, conquistada en 2014. |
-| **La Duodécima** | La duodécima Copa de Europa, conquistada en 2017. |
-| **La Decimotercera** | La decimotercera Copa de Europa, conquistada en 2018. |
-| **Remontada** | Darle la vuelta a un marcador adverso. |
-| **El Bicho / CR7** | Apodos asociados a Cristiano Ronaldo. |
-| **SIUUU** | La icónica celebración de Cristiano. |
+| English alias | Término en español | Meaning / Significado |
+|:---|:---|:---|
+| **Madridism / Madridista spirit** | **Madridismo** | The passion, identity and pride of supporting Real Madrid. / La pasión, identidad y orgullo de ser del Real Madrid. |
+| **Madrid fan / Real Madrid supporter** | **Madridista** | A supporter of Real Madrid. / Aficionado del Real Madrid. |
+| **Come on, Madrid!** | **¡Hala Madrid!** | The club's famous rallying cry. / El grito de apoyo al club. |
+| **Until the end, come on, Real!** | **¡Hasta el final, vamos Real!** | Stay behind the team until the final whistle. / Apoyar al equipo hasta el último minuto. |
+| **The Whites** | **Los Blancos** | Real Madrid's nickname, inspired by its traditional white kit. / Apodo por su camiseta blanca. |
+| **The White House** | **La Casa Blanca** | A nickname associated with Real Madrid. / Sobrenombre asociado al club. |
+| **The Bernabéu** | **El Bernabéu** | Real Madrid's home stadium. / El estadio del Real Madrid. |
+| **The Madrid DNA / Winning mentality** | **ADN Madridista** | Competitive character, belief and the will to fight back. / Carácter competitivo, fe y mentalidad de remontada. |
+| **The Tenth** | **La Décima** | Real Madrid's tenth European Cup, won in 2014. / La décima Copa de Europa, conquistada en 2014. |
+| **The Twelfth** | **La Duodécima** | Real Madrid's twelfth European Cup, won in 2017. / La duodécima Copa de Europa, conquistada en 2017. |
+| **The Thirteenth** | **La Decimotercera** | Real Madrid's thirteenth European Cup, won in 2018. / La decimotercera Copa de Europa, conquistada en 2018. |
+| **Comeback** | **La Remontada** | Turning around a losing score. / Darle la vuelta a un marcador adverso. |
+| **Magical European night** | **Noche mágica europea** | A memorable night of European football. / Una noche inolvidable de fútbol europeo. |
+| **The Beast** | **El Bicho** | Cristiano Ronaldo's famous nickname. / Apodo famoso de Cristiano Ronaldo. |
+| **Mr. Champions League** | **CR7 / El Rey de la Champions** | A popular label for Ronaldo's extraordinary Champions League legacy. / Apodo que alude a su extraordinario legado en la Champions. |
+| **The iconic leap and shout** | **El salto y el grito de Cristiano** | Ronaldo's signature celebration. / La celebración característica de Cristiano. |
+| **The SIU celebration** | **¡Siuuu!** | Cristiano's iconic goal celebration. / La celebración icónica de sus goles. |
+| **Starting eleven** | **El once inicial** | The eleven players selected to start a match. / Los once jugadores titulares. |
+| **Tactics board** | **La pizarra táctica** | The coach's tactical plan. / El esquema y plan táctico del entrenador. |
+| **The pitch** | **El terreno de juego** | The football field. / El campo donde se juega. |
+| **The scoreboard** | **El marcador** | The current match score. / El resultado del partido. |
+| **The trophy cabinet / Honours** | **El palmarés** | The titles and honours won by a club or player. / Los títulos y distinciones conseguidos. |
+| **Comeback mentality** | **Espíritu de remontada** | The belief that a match can still be turned around. / La convicción de que aún se puede remontar. |
+| **Added time / Stoppage time** | **Tiempo añadido** | Extra minutes added by the referee at the end of a half. / Minutos que añade el árbitro al final de cada parte. |
+| **Extra time** | **Prórroga** | Two additional periods played when a knockout match is level. / Dos tiempos adicionales si una eliminatoria sigue empatada. |
+| **Penalty shootout** | **Tanda de penaltis** | A series of penalties used to decide a tied knockout match. / Serie de penaltis para decidir una eliminatoria. |
+| **Brace** | **Doblete** | Two goals scored by one player in a match. / Dos goles marcados por un jugador en un partido. |
+| **Hat-trick** | **Triplete** | Three goals scored by one player in a match. / Tres goles marcados por un jugador en un partido. |
+| **World-class goal** | **Golazo** | A spectacular or exceptional goal. / Un gol espectacular. |
+| **Youth academy** | **La cantera** | The club's youth development system. / El fútbol base y sistema de formación del club. |
+| **Royal heritage / Class** | **Señorío** | A traditional idea of dignity, sportsmanship and class associated with the club. / Concepto tradicional de dignidad, deportividad y elegancia asociado al club. |
 
 </div>
 
@@ -92,7 +110,7 @@ I'm an AI & ML student, full-stack developer and freelancer focused on building 
 
 <div align="center">
 
-## `02 / EL ONCE INICIAL`
+## `02 / CURRENT OPERATIONS · EL ONCE INICIAL`
 
 *Engineering intelligent systems. Building useful products.*
 
@@ -149,7 +167,7 @@ Containers · Infrastructure
 
 <div align="center">
 
-## `03 / LA PIZARRA TÁCTICA`
+## `03 / TECH STACK · LA PIZARRA TÁCTICA`
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2200&pause=700&color=D4AF37&center=true&vCenter=true&width=650&lines=TOOLS+ARE+EXTENSIONS+OF+THOUGHT;LEARN+THE+TOOLS.+ENGINEER+THE+SYSTEMS." />
 
@@ -205,7 +223,7 @@ Containers · Infrastructure
 
 <div align="center">
 
-## `04 / EL TERRENO DE JUEGO`
+## `04 / FEATURED PROJECTS · EL TERRENO DE JUEGO`
 
 *From concepts to functional systems.*
 
@@ -286,7 +304,7 @@ Containers · Infrastructure
 
 <div align="center">
 
-## `05 / ADN DE CAMPEÓN`
+## `05 / ENGINEERING DNA · ADN DE CAMPEÓN`
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=1500&pause=450&color=D4AF37&center=true&vCenter=true&width=700&lines=IDEA+%E2%86%92+RESEARCH;RESEARCH+%E2%86%92+ARCHITECTURE;ARCHITECTURE+%E2%86%92+BUILD;BUILD+%E2%86%92+DEBUG;DEBUG+%E2%86%92+OPTIMIZE;OPTIMIZE+%E2%86%92+SHIP" />
 
@@ -328,7 +346,7 @@ Containers · Infrastructure
 
 <div align="center">
 
-## `06 / EL MARCADOR`
+## `06 / GITHUB SCOREBOARD · EL MARCADOR`
 
 <img src="https://github-readme-stats.vercel.app/api?username=vijay2git&show_icons=true&theme=transparent&hide_border=true&title_color=D4AF37&icon_color=D4AF37&text_color=FFFFFF&rank_icon=github" width="49%" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=vijay2git&theme=dark&hide_border=true&background=00000000&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37" width="49%" />
@@ -347,7 +365,7 @@ Containers · Infrastructure
 
 <div align="center">
 
-## `07 / NOCHES EUROPEAS EN EL BERNABÉU`
+## `07 / EUROPEAN NIGHTS AT THE BERNABÉU · NOCHES EUROPEAS`
 
 **YOUR CONTRIBUTIONS. REIMAGINED AS ARCADE GAMES.**
 
@@ -383,7 +401,7 @@ Containers · Infrastructure
 
 <div align="center">
 
-## `08 / EL CAMINO A LA GLORIA`
+## `08 / ROAD TO GLORY · EL CAMINO A LA GLORIA`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vijay2git/vijay2git/output/github-contribution-grid-snake-dark.svg" />
@@ -397,7 +415,7 @@ Containers · Infrastructure
 
 <div align="center">
 
-## `09 / EL PALMARÉS`
+## `09 / HONOURS & TROPHIES · EL PALMARÉS`
 
 <img src="https://github-profile-trophy.vercel.app/?username=vijay2git&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7" width="100%" alt="GitHub profile trophies" />
 
@@ -407,7 +425,7 @@ Containers · Infrastructure
 
 <div align="center">
 
-## `10 / PRÓXIMO OBJETIVO`
+## `10 / NEXT MISSION · PRÓXIMO OBJETIVO`
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=21&duration=2000&pause=600&color=D4AF37&center=true&vCenter=true&width=850&lines=MASTER+ARTIFICIAL+INTELLIGENCE;ENGINEER+PRODUCTION+SYSTEMS;BUILD+INTELLIGENT+PRODUCTS;LEVEL+UP+EVERY+DAY;NUNCA+DEJES+DE+CONSTRUIR;HASTA+EL+FINAL" />
 
@@ -425,7 +443,7 @@ Containers · Infrastructure
 
 <div align="center">
 
-## `11 / EL VESTUARIO`
+## `11 / THE LOCKER ROOM · EL VESTUARIO`
 
 <a href="https://github.com/vijay2git">
   <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
